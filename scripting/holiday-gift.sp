@@ -1,5 +1,7 @@
 #include <sourcemod>
 
+#include "modules/console-variable.sp"
+
 public Plugin myinfo = {
     name = "Holiday gift",
     author = "Dron-elektron",
@@ -7,3 +9,7 @@ public Plugin myinfo = {
     version = "0.1.0",
     url = "https://github.com/dronelektron/sm-holiday-gift"
 };
+
+public void OnPluginStart() {
+    Variable_Create();
+}
