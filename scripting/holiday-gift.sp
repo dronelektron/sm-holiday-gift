@@ -1,6 +1,9 @@
 #include <sourcemod>
+#include <sdkhooks>
 
 #include "modules/console-variable.sp"
+#include "modules/forward.sp"
+#include "modules/sdk-hook.sp"
 
 public Plugin myinfo = {
     name = "Holiday gift",
@@ -12,4 +15,11 @@ public Plugin myinfo = {
 
 public void OnPluginStart() {
     Variable_Create();
+    Forward_Create();
+}
+
+public void OnEntityCreated(int entity, const char[] className) {
+    if (strcmp(className, "holiday_gift") == 0) {
+        SdkHook_OnGiftGrabbed(entity);
+    }
 }
