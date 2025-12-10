@@ -12,7 +12,7 @@ Allows you to manage holiday gifts
 
 ### Console Variables
 
-The following console variables have the `FCVAR_CHEAT` flag removed:
+The following console variables have the `FCVAR_CHEAT` flag removed, which will allow them to be used without `sv_cheats 1`
 
 * dod_winter_never_drop_presents
 * dod_winter_always_drop_presents
